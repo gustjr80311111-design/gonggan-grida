@@ -693,6 +693,7 @@ strong{ font-weight: 700; }
 .guide-list li.is-notice{ background: #EEF3EC; border-radius: 14px; padding: 16px; margin: 8px 0; border-bottom: 0; }
 .guide-list li.is-accent{
   background: #fff7ed;
+  border: 1px solid rgba(234,88,12,.16);
   border-left: 3px solid #ea580c;
   border-radius: 8px;
   padding: 14px 16px;
@@ -759,6 +760,7 @@ strong{ font-weight: 700; }
   line-height: 1.65;
   color: #c2410c;
   background: #fff7ed;
+  border: 1px solid rgba(234,88,12,.16);
   border-left: 3px solid #ea580c;
   border-radius: 8px;
 }
