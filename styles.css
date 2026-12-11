@@ -740,6 +740,8 @@ strong{ font-weight: 700; }
 }
 .contact-phone:hover strong{ color: var(--green-soft); }
 .contact-actions{ display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.contact-note{ margin: 14px 0 0; max-width: 480px; font-size: 14px; line-height: 1.7; color: var(--body); }
+.contact-note em{ font-style: normal; font-weight: 700; color: var(--ink); }
 
 .addr-card{
   margin-top: 34px;
