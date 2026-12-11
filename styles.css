@@ -740,8 +740,19 @@ strong{ font-weight: 700; }
 }
 .contact-phone:hover strong{ color: var(--green-soft); }
 .contact-actions{ display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-.contact-note{ margin: 14px 0 0; max-width: 480px; font-size: 14px; line-height: 1.7; color: var(--body); }
-.contact-note em{ font-style: normal; font-weight: 700; color: var(--ink); }
+.contact-note{
+  margin: 14px 0 0;
+  max-width: 520px;
+  padding: 10px 14px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.65;
+  color: #c2410c;
+  background: #fff7ed;
+  border-left: 3px solid #ea580c;
+  border-radius: 8px;
+}
+.contact-note em{ font-style: normal; font-weight: 800; color: #9a3412; }
 
 .addr-card{
   margin-top: 34px;
