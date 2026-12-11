@@ -691,6 +691,16 @@ strong{ font-weight: 700; }
 .guide-list strong{ display: block; font-size: 15.5px; color: var(--ink); margin-bottom: 2px; }
 .guide-list p{ font-size: 14px; line-height: 1.65; color: var(--body); }
 .guide-list li.is-notice{ background: #EEF3EC; border-radius: 14px; padding: 16px; margin: 8px 0; border-bottom: 0; }
+.guide-list li.is-accent{
+  background: #fff7ed;
+  border-left: 3px solid #ea580c;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.guide-list li.is-accent .g-ico{ background: #fff; border-color: rgba(234,88,12,.28); }
+.guide-list li.is-accent .g-ico svg{ stroke: #ea580c; }
+.guide-list li.is-accent strong{ color: #9a3412; font-weight: 800; line-height: 1.5; }
+.guide-list li.is-accent p{ color: #c2410c; font-weight: 600; }
 
 .rule-list{ display: grid; gap: 8px; }
 .rule-list li{
