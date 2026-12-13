@@ -228,9 +228,9 @@ strong{ font-weight: 700; }
 .hero-bg{
   position: absolute;
   inset: 0;
-  background-image: url("images/hero-sunset.jpg");
+  background-image: url("images/hero-night-signage.jpg");
   background-size: cover;
-  background-position: center 58%;
+  background-position: center 45%;
   transform: scale(1.02);
   animation: heroZoom 18s ease-out both;
 }
@@ -956,6 +956,11 @@ strong{ font-weight: 700; }
   .hero-bg{ animation: none; }
   .reveal{ opacity: 1; transform: none; transition: none; }
   .tile img, .btn{ transition: none; }
+}
+
+/* 세로가 긴 화면(폰·태블릿 세로)에서는 가운데가 아니라 왼쪽 본채·LED 간판이 남도록 */
+@media (max-aspect-ratio: 5/4){
+  .hero-bg{ background-position: 27% 50%; }
 }
 
 /* =========================================================
