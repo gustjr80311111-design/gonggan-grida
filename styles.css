@@ -1162,7 +1162,7 @@ strong{ font-weight: 700; }
   .media-tall{ aspect-ratio: 4 / 3; }
   .about-media img{ height: 100%; }
 
-  .vp-frame{ max-width: 280px; }
+  .vp-frame{ max-width: 320px; }
   .vp-lead{ font-size: 17px; }
   .vp-lead br{ display: none; }
   .vp-desc{ font-size: 15.5px; }
