@@ -524,6 +524,7 @@ strong{ font-weight: 700; }
 .vp-video{
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 9 / 16;
   object-fit: cover;
   background: #16261C;
