@@ -228,9 +228,9 @@ strong{ font-weight: 700; }
 .hero-bg{
   position: absolute;
   inset: 0;
-  background-image: url("images/hero-night-signage.jpg");
+  background-image: url("images/hero-day-complete.jpg?v=20261219a");
   background-size: cover;
-  background-position: center 45%;
+  background-position: 38% 45%;
   transform: scale(1.02);
   animation: heroZoom 18s ease-out both;
 }
@@ -240,8 +240,8 @@ strong{ font-weight: 700; }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(11,20,14,.58) 0%, rgba(11,20,14,.12) 34%, rgba(11,20,14,.06) 52%, rgba(11,20,14,.62) 100%),
-    linear-gradient(90deg, rgba(11,20,14,.36) 0%, rgba(11,20,14,.02) 62%);
+    linear-gradient(180deg, rgba(11,20,14,.58) 0%, rgba(11,20,14,.26) 22%, rgba(11,20,14,.34) 48%, rgba(11,20,14,.70) 74%, rgba(11,20,14,.86) 100%),
+    linear-gradient(90deg, rgba(11,20,14,.46) 0%, rgba(11,20,14,.18) 55%, rgba(11,20,14,.03) 85%);
 }
 .hero-inner{
   position: relative;
@@ -1031,9 +1031,20 @@ strong{ font-weight: 700; }
   .tile img, .btn{ transition: none; }
 }
 
-/* 세로가 긴 화면(폰·태블릿 세로)에서는 가운데가 아니라 왼쪽 본채·LED 간판이 남도록 */
+/* 태블릿 가로 등 3:2 이하 화면에서는 가운데가 아니라 왼쪽 간판·본채가 남도록 */
+@media (max-aspect-ratio: 3/2){
+  .hero-bg{ background-position: 20% 45%; }
+}
+
+/* 세로가 긴 화면(폰·태블릿 세로)에서는 왼쪽 간판·본채 입구가 위쪽에 남도록 하고,
+   낮 사진 위에서도 흰 글씨가 읽히도록 덮개를 조금 더 짙게 */
 @media (max-aspect-ratio: 5/4){
-  .hero-bg{ background-position: 27% 50%; }
+  .hero-bg{ background-position: 12% 55%; background-size: auto 125%; animation: none; }
+  .hero::after{
+    background:
+      linear-gradient(180deg, rgba(11,20,14,.66) 0%, rgba(11,20,14,.36) 20%, rgba(11,20,14,.36) 45%, rgba(11,20,14,.70) 72%, rgba(11,20,14,.88) 100%),
+      linear-gradient(90deg, rgba(11,20,14,.40) 0%, rgba(11,20,14,.22) 55%, rgba(11,20,14,.08) 100%);
+  }
 }
 
 /* =========================================================
